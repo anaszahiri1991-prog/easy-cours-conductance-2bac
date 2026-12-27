@@ -1,0 +1,6 @@
+{
+  "name": "Conductance & Ion Migration 3D Lab",
+  "description": "Interactive 3D physics & chemistry simulation of ionic migration, conductimetric cell measurements, and how GBF alternating voltage prevents electrolysis, in Arabic and French.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
